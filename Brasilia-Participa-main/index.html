@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Registre problemas urbanos da sua região no Distrito Federal e acompanhe o andamento das solicitações.">
+    <title>Brasília Participa</title>
+    <link rel="icon" type="image/svg+xml" href="imagens/favicon-verde.svg">
+    <script src="js/ui/tema-inicial.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="inicio">
+
+<main id="conteudo">
+
+    <section class="hero">
+        <div class="container hero__conteudo">
+            <p class="hero__selo"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Distrito Federal</p>
+            <h1>Sua cidade, <span class="destaque">sua voz.</span></h1>
+            <p class="hero__texto">
+                Encontrou um problema na sua região? Registre a situação, apoie as causas
+                dos seus vizinhos e acompanhe o andamento de cada solicitação.
+            </p>
+            <div class="hero__acoes">
+                <a href="nova-demanda.html" class="btn btn--destaque btn--lg">
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>Reporte um problema na sua região
+                </a>
+                <a href="mapa.html" class="btn btn--claro btn--lg">
+                    <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>Ver no mapa
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao secao--faixa" aria-labelledby="tituloNumeros">
+        <div class="container">
+            <header class="secao__cabecalho">
+                <h2 id="tituloNumeros">Brasília em números</h2>
+                <p>A participação da população ajuda a transformar a cidade.</p>
+            </header>
+            <div class="grade-kpi" id="numerosInicio">
+                <div class="kpi"><span class="kpi__icone" aria-hidden="true"><i class="fa-solid fa-list-check"></i></span><span class="kpi__valor" data-kpi="total">—</span><span class="kpi__rotulo">Demandas registradas</span></div>
+                <div class="kpi"><span class="kpi__icone kpi__icone--sucesso" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></span><span class="kpi__valor" data-kpi="resolvidas">—</span><span class="kpi__rotulo">Demandas resolvidas</span></div>
+                <div class="kpi"><span class="kpi__icone" aria-hidden="true"><i class="fa-solid fa-thumbs-up"></i></span><span class="kpi__valor" data-kpi="apoios">—</span><span class="kpi__rotulo">Apoios da população</span></div>
+                <div class="kpi"><span class="kpi__icone" aria-hidden="true"><i class="fa-solid fa-map"></i></span><span class="kpi__valor" data-kpi="regioes">—</span><span class="kpi__rotulo">Regiões com demandas</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao" aria-labelledby="tituloComoFunciona">
+        <div class="container">
+            <header class="secao__cabecalho">
+                <h2 id="tituloComoFunciona">Como funciona</h2>
+                <p>Três passos para fazer sua região ser ouvida.</p>
+            </header>
+            <ol class="passos">
+                <li class="passo">
+                    <span class="passo__icone" aria-hidden="true"><i class="fa-solid fa-camera"></i></span>
+                    <h3>Registre</h3>
+                    <p>Descreva o problema, marque o local no mapa e, se puder, envie uma foto.</p>
+                </li>
+                <li class="passo">
+                    <span class="passo__icone" aria-hidden="true"><i class="fa-solid fa-thumbs-up"></i></span>
+                    <h3>Apoie</h3>
+                    <p>Apoie as demandas dos seus vizinhos. Quanto mais apoio, maior a prioridade.</p>
+                </li>
+                <li class="passo">
+                    <span class="passo__icone" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+                    <h3>Acompanhe</h3>
+                    <p>Veja o andamento de cada solicitação e os indicadores da sua região.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="secao secao--faixa" aria-labelledby="tituloRecentes">
+        <div class="container">
+            <header class="secao__cabecalho secao__cabecalho--linha">
+                <div>
+                    <h2 id="tituloRecentes">Demandas recentes</h2>
+                    <p>Os problemas registrados mais recentemente pela população.</p>
+                </div>
+                <a href="demandas.html" class="btn btn--secundario">Ver todas<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </header>
+            <div class="grade-demandas" id="demandasRecentes" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <section class="secao" aria-labelledby="tituloCategorias">
+        <div class="container">
+            <header class="secao__cabecalho">
+                <h2 id="tituloCategorias">Explore por categoria</h2>
+                <p>Veja as demandas de cada área da cidade.</p>
+            </header>
+            <div class="grade-categorias" id="categoriasInicio"></div>
+        </div>
+    </section>
+
+    <section class="secao">
+        <div class="container">
+            <div class="chamada">
+                <div>
+                    <h2>Viu algo que precisa de atenção?</h2>
+                    <p>Leva menos de dois minutos para registrar uma demanda.</p>
+                </div>
+                <a href="nova-demanda.html" class="btn btn--destaque btn--lg"><i class="fa-solid fa-plus" aria-hidden="true"></i>Registrar demanda</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="js/data/categorias.js"></script>
+<script src="js/data/regioes.js"></script>
+<script src="js/data/demandas-seed.js"></script>
+<script src="js/core/util.js"></script>
+<script src="js/core/storage.js"></script>
+<script src="js/core/dominio.js"></script>
+<script src="js/core/api.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/componentes.js"></script>
+<script src="js/pages/inicio.js"></script>
+</body>
+</html>
